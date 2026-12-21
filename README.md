@@ -160,3 +160,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Face Recognition Toolkit cover](https://capsule-render.vercel.app/api?type=waving&color=0:42275a,100:734b6d&height=160&section=header&text=Face%20Recognition%20Toolkit&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Face Recognition Toolkit repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=face-recognition-toolkit&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
