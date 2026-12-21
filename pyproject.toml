@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-recognition-toolkit"
+version = "1.0.0"
+description = "Synthetic-data-only face recognition research toolkit (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+keywords = ["face-recognition", "biometrics", "synthetic-data", "evaluation"]
+dependencies = []
+
+[project.scripts]
+face-toolkit = "face_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
