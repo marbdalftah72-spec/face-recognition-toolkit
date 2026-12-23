@@ -20,7 +20,7 @@ database.
 ## Quick start
 
 ```bash
-cd project45-face-recognition-toolkit
+cd face-recognition-toolkit
 PYTHONPATH=src python3 -m face_toolkit demo
 PYTHONPATH=src python3 -m face_toolkit evaluate --identities 30 --pairs 5
 PYTHONPATH=src python3 -m face_toolkit scene
